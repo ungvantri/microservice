@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: kafka-broker
+
+server:
+  port: 8090
